@@ -19,5 +19,5 @@ Atualmente, estou em busca de oportunidades de estágio em **Data Science e Anal
 *   **Data Viz:** Criação de relatórios técnicos padronizados para diferentes públicos (desde a Vigilância Epidemiológica até o meio acadêmico)
 
 ### 📫 Como me encontrar
-*   **LinkedIn:** www.linkedin.com/in/maria-júlia-pompei-54ba58285
+*   **LinkedIn:** www.linkedin.com/in/maria-julia-pompei
 *   **E-mail:** mariajuliapompei@gmail.com
